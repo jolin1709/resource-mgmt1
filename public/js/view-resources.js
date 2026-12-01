@@ -29,3 +29,4 @@ function viewResources() {
 
     request.send();
 }
+}
