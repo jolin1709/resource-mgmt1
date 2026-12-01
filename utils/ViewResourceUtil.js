@@ -18,3 +18,4 @@ async function viewResources(req, res) {
 }
 
 module.exports = { viewResources };
+module.exports = { viewResources };
